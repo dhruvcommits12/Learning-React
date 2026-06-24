@@ -1,13 +1,25 @@
 
 function App() {
+
+   const posts = [{
+      name:"Ethan",
+      content:"Working on a movie rn"},
+      {
+        name:"Dhruv",
+        content:"I got hired in google"
+      },
+      {
+        name:"Aarnav",
+        content:"I got promoted in Intel"
+      }
+
+   ]
  
   return (
    <div>
     <h1>Something like Linkedin!!</h1>
-    <Post name="Ethan" content="Working on a movie rn"/>
-    <Post name="Dhruv" content="I got hired in google"/>
-    <Post name="James" content="I finally became a grandmaster on CF"/>
-    <Post name="Shreya" content="I moved to Bangalore" />
+    {posts.map(p => <Post name ={p.name} content = {p.content}/>)}
+
    </div>
   )
   
